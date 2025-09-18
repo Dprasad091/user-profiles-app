@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/user-profiles-app/static/css/main.e6c13ad2.css",
+    "main.js": "/user-profiles-app/static/js/main.10c0d0c5.js",
+    "static/js/453.467a8585.chunk.js": "/user-profiles-app/static/js/453.467a8585.chunk.js",
+    "index.html": "/user-profiles-app/index.html",
+    "main.e6c13ad2.css.map": "/user-profiles-app/static/css/main.e6c13ad2.css.map",
+    "main.10c0d0c5.js.map": "/user-profiles-app/static/js/main.10c0d0c5.js.map",
+    "453.467a8585.chunk.js.map": "/user-profiles-app/static/js/453.467a8585.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.10c0d0c5.js"
+  ]
+}
